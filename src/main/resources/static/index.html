@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My To-Do List</h1>
+
+        <!-- Add Task -->
+        <div class="task-form">
+
+            <h2>Add Task</h2>
+
+            <input type="text" id="title" placeholder="Task title">
+
+            <input type="text" id="description"
+                   placeholder="Task description">
+
+            <select id="status">
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <button onclick="addTask()">Add Task</button>
+
+        </div>
+
+
+        <!-- Search -->
+        <div class="search-section">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search tasks..."
+                onkeyup="searchTasks()">
+
+        </div>
+
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <button onclick="filterTasks('All')">
+                All
+            </button>
+
+            <button onclick="filterTasks('Pending')">
+                Pending
+            </button>
+
+            <button onclick="filterTasks('In Progress')">
+                In Progress
+            </button>
+
+            <button onclick="filterTasks('Completed')">
+                Completed
+            </button>
+
+        </div>
+
+
+        <!-- Task List -->
+        <div id="taskList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
